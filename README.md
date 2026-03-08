@@ -2,7 +2,7 @@
 
 Profitable England Premier League Betting Strategy - A Full End-to-End Experiment
 
-**Full write-up:** [Can a Machine Learning Model Beat the Bookmaker?](<MEDIUM_URL>) — end-to-end experiment from scraping to +107% ROI backtest.
+**Full write-up:** [Can a Machine Learning Model Beat the Bookmaker?](<https://medium.com/@omnimahui/profitable-england-premier-league-betting-strategy-a-full-end-to-end-experiment-2a53b32ba16d>) — end-to-end experiment from scraping to +107% ROI backtest.
 
 ---
 
