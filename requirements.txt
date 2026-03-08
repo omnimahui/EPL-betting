@@ -1,0 +1,10 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+pandas>=2.1.0
+numpy>=1.26.0
+torch>=2.2.0
+gymnasium>=0.29.0
+scikit-learn>=1.4.0
+shap>=0.44.0
+matplotlib>=3.8.0
