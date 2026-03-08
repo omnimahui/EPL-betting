@@ -1,6 +1,6 @@
 # EPL Match Predictor
 
-Machine learning pipeline for Premier League match outcome prediction, combining football-data.co.uk stats with Understat xG data. Includes feature engineering, supervised/RL models, and a walk-forward value-betting backtest.
+Profitable England Premier League Betting Strategy - A Full End-to-End Experiment
 
 **Full write-up:** [Can a Machine Learning Model Beat the Bookmaker?](<MEDIUM_URL>) — end-to-end experiment from scraping to +107% ROI backtest.
 
